@@ -12,10 +12,10 @@ firmware/anti_sleep_alarm/anti_sleep_alarm.ino
 |------------------------|-----------------|
 | Open / normal blinking | Motor ON, buzzer OFF |
 | Closed ≥ 3 seconds | Buzzer ON (warning), motor still ON |
-| Closed ≥ 4 seconds | Motor OFF via relay (emergency stop), buzzer remains ON |
+| Closed ≥ 5 seconds | Motor OFF via relay (emergency stop), buzzer remains ON |
 | Eye opens again | Reset to normal operation |
 
-These thresholds match the original Arduino implementation and project AIM. The written theory also mentioned ~5 seconds for braking; that inconsistency is documented below.
+Warning is 3 seconds. Emergency stop is 5 seconds.
 
 ## Original Implementation (Documented)
 
@@ -102,7 +102,7 @@ NORMAL → EYE_CLOSED → WARNING → EMERGENCY_STOP
 | Constant | Default | Meaning |
 |----------|---------|---------|
 | `WARNING_THRESHOLD_MS` | 3000 | Buzzer activation |
-| `STOP_THRESHOLD_MS` | 4000 | Motor stop via relay |
+| `STOP_THRESHOLD_MS` | 5000 | Motor stop via relay |
 | `SENSOR_DEBOUNCE_MS` | 50 | Glitch rejection |
 | `EYE_CLOSED_LEVEL` | HIGH | Matches theory |
 | `RELAY_ACTIVE_LOW` | false | Matches original HIGH=stop semantics |

@@ -47,9 +47,9 @@ Driver drowsiness is a major contributor to road accidents during long drives. T
 |---------------|---------|------------|
 | Theory section | ~3 seconds | ~5 seconds |
 | AIM / original code | implied by code | ~4 seconds |
-| Final repository firmware | **3 seconds** | **4 seconds** |
+| Final repository firmware | **3 seconds** | **5 seconds** |
 
-The firmware follows the **original Arduino implementation and AIM**, while clearly documenting the theory mismatch.
+The firmware warns at 3 seconds and stops the motor at 5 seconds.
 
 ## Relay Logic Conclusion
 

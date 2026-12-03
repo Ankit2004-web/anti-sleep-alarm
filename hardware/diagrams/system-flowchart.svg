@@ -63,7 +63,7 @@
   <line x1="450" y1="745" x2="450" y2="780" stroke="#334155" stroke-width="2"/>
 
   <polygon points="450,780 590,840 450,900 310,840" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
-  <text x="450" y="835" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#7f1d1d">Closed e 4 s?</text>
+  <text x="450" y="835" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#7f1d1d">Closed ≥ 5 s?</text>
 
   <!-- stop no -->
   <line x1="310" y1="840" x2="200" y2="840" stroke="#334155" stroke-width="2"/>

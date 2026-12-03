@@ -34,7 +34,7 @@ Blink Sensor (IR TX/RX on spectacles)
 2. Firmware continuously reads the blink sensor (debounced).
 3. If the eye remains closed:
    - ≥ 3 s → warning buzzer
-   - ≥ 4 s → relay stops the hobby motor
+   - ≥ 5 s → relay stops the hobby motor
 4. If the eye opens / blinking resumes, the system resets to normal.
 
 ## State Model
@@ -43,8 +43,8 @@ Blink Sensor (IR TX/RX on spectacles)
 |-------|-----------------|---------|
 | `NORMAL` | Eye open | Motor ON, buzzer OFF |
 | `EYE_CLOSED` | Closure detected, < 3 s | Motor ON, buzzer OFF |
-| `WARNING` | Closure ≥ 3 s and < 4 s | Motor ON, buzzer ON |
-| `EMERGENCY_STOP` | Closure ≥ 4 s | Motor OFF, buzzer ON |
+| `WARNING` | Closure ≥ 3 s and < 5 s | Motor ON, buzzer ON |
+| `EMERGENCY_STOP` | Closure ≥ 5 s | Motor OFF, buzzer ON |
 
 ## Hardware/Software Boundary
 

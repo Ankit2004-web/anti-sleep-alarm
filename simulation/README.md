@@ -38,7 +38,7 @@ The provided Wokwi sketch uses the same thresholds and state machine as the hard
 ## Expected simulated timing
 
 - Hold ≥ 3 s → warning buzzer path
-- Hold ≥ 4 s → emergency stop path
+- Hold ≥ 5 s → emergency stop path
 - Release → reset to normal
 
 ## Limitations

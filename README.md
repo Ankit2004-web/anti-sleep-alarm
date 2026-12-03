@@ -134,7 +134,7 @@ Full wiring guide: [`docs/wiring.md`](docs/wiring.md)
 3. Documented sensor polarity: **eye shut → HIGH**.  
 4. If closure persists:
    - **≥ 3 s** → buzzer warning  
-   - **≥ 4 s** → relay stops the hobby motor  
+   - **≥ 5 s** → relay stops the hobby motor  
 5. When blinking / eye-open resumes → system resets to normal.  
 
 ---
@@ -145,7 +145,7 @@ Full wiring guide: [`docs/wiring.md`](docs/wiring.md)
 |-------|-----------|---------|
 | **Normal** | Eye open / short blinks | Motor ON · Buzzer OFF |
 | **Warning** | Eye closed ≥ **3 s** | Motor ON · Buzzer ON |
-| **Emergency** | Eye closed ≥ **4 s** | Motor OFF · Buzzer ON |
+| **Emergency** | Eye closed ≥ **5 s** | Motor OFF · Buzzer ON |
 | **Recovery** | Eye opens again | Return to Normal |
 
 <details>
@@ -155,9 +155,9 @@ Full wiring guide: [`docs/wiring.md`](docs/wiring.md)
 |--------|---------|------|
 | Theory text | ~3 s | ~5 s |
 | AIM + original code | — | ~4 s |
-| **Final firmware** | **3 s** | **4 s** |
+| **Final firmware** | **3 s** | **5 s** |
 
-The repository follows the original implementation / AIM and documents the theory mismatch instead of hiding it.
+The repository firmware warns at 3 s and stops the motor at 5 s.
 
 </details>
 
@@ -278,7 +278,7 @@ anti-sleep-alarm/
 3. Confirm motor runs in normal state  
 4. Hold eye closed:
    - ~**3 s** → hear buzzer  
-   - ~**4 s** → observe motor stop  
+   - ~**5 s** → observe motor stop  
 5. Open eyes / resume blinking to reset  
 6. Optional: Serial Monitor at **115200** baud for state logs  
 
@@ -290,7 +290,7 @@ anti-sleep-alarm/
 |------|----------|
 | Normal blinking | Motor ON, buzzer OFF |
 | Eye closed ≥ 3 s | Buzzer ON |
-| Eye closed ≥ 4 s | Motor safety stop |
+| Eye closed ≥ 5 s | Motor safety stop |
 | Blink resumes | Reset to normal |
 
 Full scenarios: [`docs/testing.md`](docs/testing.md)

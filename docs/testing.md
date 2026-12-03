@@ -3,7 +3,7 @@
 These tests match the **final firmware** thresholds:
 
 - Warning: **3 seconds** eye closure → buzzer ON
-- Emergency: **4 seconds** eye closure → motor stopped via relay
+- Emergency: **5 seconds** eye closure → motor stopped via relay
 - Eye open / blink resume → reset to normal
 
 ## Preconditions
@@ -31,7 +31,7 @@ These tests match the **final firmware** thresholds:
 **Procedure**
 
 1. Force the sensor into the eye-closed condition.
-2. Hold for about **3 seconds** (but less than 4).
+2. Hold for about **3 seconds** (but less than 5).
 
 **Expected**
 
@@ -43,7 +43,7 @@ These tests match the **final firmware** thresholds:
 
 **Procedure**
 
-1. Keep the eye-closed condition beyond **4 seconds**.
+1. Keep the eye-closed condition beyond **5 seconds**.
 
 **Expected**
 
@@ -92,7 +92,7 @@ These tests match the **final firmware** thresholds:
 If using the Wokwi project under `simulation/wokwi`:
 
 - Use the documented substitute input (button/toggle) to emulate eye closed/open
-- Verify the same 3 s / 4 s thresholds in the simulator Serial output
+- Verify the same 3 s / 5 s thresholds in the simulator Serial output
 
 Simulation validates control logic timing. It does **not** fully reproduce the physical IR spectacles sensor optics.
 

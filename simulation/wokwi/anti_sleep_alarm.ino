@@ -18,7 +18,7 @@ const uint8_t BUZZER_PIN = 12;
 const uint8_t MOTOR_RELAY_PIN = 13;
 
 const unsigned long WARNING_THRESHOLD_MS = 3000UL;
-const unsigned long STOP_THRESHOLD_MS = 4000UL;
+const unsigned long STOP_THRESHOLD_MS = 5000UL;
 const unsigned long SENSOR_DEBOUNCE_MS = 50UL;
 
 // In Wokwi button emulation, pressed => LOW => treat as eye closed.

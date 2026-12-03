@@ -69,7 +69,7 @@
             <p>Warning threshold — buzzer activates</p>
           </article>
           <article>
-            <h3>4 s</h3>
+            <h3>5 s</h3>
             <p>Emergency threshold — motor stop via relay</p>
           </article>
           <article>
@@ -142,7 +142,7 @@
       <div class="section-head reveal">
         <p class="eyebrow">Detection Logic</p>
         <h2>Four states. Clear thresholds.</h2>
-        <p class="section-copy">Final firmware matches the original AIM / Arduino timing: warn at 3 seconds, stop at 4 seconds. Eye-open resets the system.</p>
+        <p class="section-copy">Final firmware warns at 3 seconds and stops the motor at 5 seconds. Eye-open resets the system.</p>
       </div>
       <div class="state-grid reveal">
         <article>
@@ -157,7 +157,7 @@
         </article>
         <article>
           <p class="tag danger">Emergency</p>
-          <h3>Closed ≥ 4 seconds</h3>
+          <h3>Closed ≥ 5 seconds</h3>
           <p>Motor OFF · Buzzer ON</p>
         </article>
         <article>
@@ -237,7 +237,7 @@
         <li>Select <strong>Arduino UNO</strong> + COM port, then upload</li>
         <li>Wire sensor → D2, buzzer → D12, relay → D13</li>
         <li>Power motor through relay COM/NC with 9V battery</li>
-        <li>Hold eye closed: ~3 s buzzer, ~4 s motor stop</li>
+        <li>Hold eye closed: ~3 s buzzer, ~5 s motor stop</li>
         <li>Optional Serial Monitor at <strong>115200</strong> baud</li>
       </ol>
     </section>

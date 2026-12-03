@@ -50,7 +50,7 @@ This is the most common relay-module mismatch.
 ## Alarm is too slow
 
 - Decrease thresholds in firmware constants
-- Remember final defaults are 3 s warning / 4 s stop to match the original code/AIM
+- Remember final defaults are 3 s warning / 5 s stop
 
 ## Arduino not detected / upload fails
 

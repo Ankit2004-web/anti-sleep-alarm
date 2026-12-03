@@ -28,12 +28,9 @@ const uint8_t MOTOR_RELAY_PIN  = 13;
 // ---------------------------------------------------------------------------
 // Timing thresholds (milliseconds)
 // ---------------------------------------------------------------------------
-// Original documentation:
-//  - Theory: buzzer ~3 s, brakes ~5 s
-//  - Aim / original code: stop at ~4 s
-// Final implementation matches the original Arduino code + AIM statement.
+// Warning at 3 s (buzzer). Emergency stop at 5 s (motor via relay).
 const unsigned long WARNING_THRESHOLD_MS = 3000UL;  // activate buzzer
-const unsigned long STOP_THRESHOLD_MS    = 4000UL;  // stop motor via relay
+const unsigned long STOP_THRESHOLD_MS    = 5000UL;  // stop motor via relay
 
 // Ignore very short LOW/HIGH glitches from the IR sensor.
 const unsigned long SENSOR_DEBOUNCE_MS = 50UL;
