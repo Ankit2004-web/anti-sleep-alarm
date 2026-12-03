@@ -365,11 +365,11 @@ Details: [`website/README.md`](website/README.md)
 
 ---
 
-## 👤 Individual Contribution
+## 👤 Credits
 
-**Ankit Biswas** · Student ID **22052533** · **CSE-3**
+**Ankit Biswas** — documentation lead
 
-Primary contribution recorded in the source PDF: **documentation**
+Primary contribution: **documentation**
 
 - Research  
 - Technical writing  

@@ -59,7 +59,7 @@ From the written procedure (motor on relay **NC**) and original output pattern (
 - Implemented as `RELAY_ACTIVE_LOW = false` by default
 - Made configurable because commercial modules vary
 
-## Individual Contribution — Ankit Biswas (22052533, CSE-3)
+## Individual Contribution — Ankit Biswas
 
 Primary contribution documented in the source PDF: **documentation**.
 

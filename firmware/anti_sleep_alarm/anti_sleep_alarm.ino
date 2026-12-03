@@ -6,7 +6,7 @@
  *  2) Sounds a piezo buzzer after a warning threshold
  *  3) Stops a hobby motor via relay after an emergency threshold
  *
- * Source of truth: academic project documentation by Ankit Biswas (22052533)
+ * Source of truth: academic project documentation by Ankit Biswas
  * and team. This firmware preserves the intended safety behavior while
  * replacing the original blocking loop with a non-blocking state machine.
  *

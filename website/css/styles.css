@@ -653,21 +653,21 @@ th {
   display: grid;
   gap: 0.35rem;
   align-content: center;
-  min-height: 180px;
+  min-height: 220px;
   padding: 1.5rem;
   border-radius: var(--radius);
   color: #fff !important;
   background:
-    linear-gradient(145deg, rgba(142, 12, 24, 0.92), rgba(240, 96, 0, 0.88)),
-    url("../assets/project-photo.png") center/cover;
+    linear-gradient(90deg, rgba(62, 8, 12, 0.72) 0%, rgba(62, 8, 12, 0.28) 46%, rgba(62, 8, 12, 0.08) 100%),
+    url("../assets/working-video-bg.jpg") center / cover no-repeat;
   box-shadow: var(--shadow);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .video-tile.alt {
   background:
-    linear-gradient(145deg, rgba(192, 16, 32, 0.92), rgba(240, 104, 0, 0.86)),
-    url("../assets/project-photo.png") center/cover;
+    linear-gradient(90deg, rgba(72, 16, 8, 0.72) 0%, rgba(72, 16, 8, 0.28) 46%, rgba(72, 16, 8, 0.08) 100%),
+    url("../assets/explanation-video-bg.jpg") center / cover no-repeat;
 }
 
 .video-tile:hover {
@@ -710,17 +710,79 @@ th {
   margin: 0.55rem 0;
 }
 
-.contrib {
-  max-width: 720px;
-  padding: 1.25rem 1.35rem;
+.credit-panel {
+  max-width: 760px;
+  padding: 1.6rem 1.6rem 1.35rem;
   border-radius: var(--radius);
   background: #fff;
   border: 1px solid var(--line);
-  box-shadow: 0 10px 28px rgba(192, 16, 32, 0.05);
+  box-shadow: 0 16px 40px rgba(192, 16, 32, 0.08);
 }
 
-.team {
+.credit-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange);
+}
+
+.credit-panel h3 {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  line-height: 1.2;
+  color: var(--deep);
+}
+
+.credit-panel > p {
+  margin: 0;
+  max-width: 62ch;
+}
+
+.credit-tags,
+.credit-team ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 1.15rem 0 0;
+  padding: 0;
+}
+
+.credit-tags li,
+.credit-team li {
+  padding: 0.38rem 0.8rem;
+  border-radius: 999px;
+  background: #fff4ee;
+  border: 1px solid #f3d2c6;
+  color: var(--deep);
+  font-size: 0.95rem;
+}
+
+.credit-team {
+  margin-top: 1.25rem;
+  padding-top: 1.05rem;
+  border-top: 1px solid var(--line);
+}
+
+.credit-team p {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
   color: var(--muted);
+}
+
+.credit-team ul {
+  margin-top: 0.7rem;
+}
+
+.credit-team li {
+  background: var(--bg);
+  color: var(--ink);
 }
 
 .footer {
